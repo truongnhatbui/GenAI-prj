@@ -19,3 +19,4 @@ Thumbs.db
 src/**/.gitkeep
 api/**/.gitkeep
 docs/**/.gitkeep
+tools/**/.gitkeep
