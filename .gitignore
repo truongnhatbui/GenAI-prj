@@ -17,3 +17,5 @@ Thumbs.db
 .DS_Store 
 
 src/**/.gitkeep
+api/**/.gitkeep
+docs/**/.gitkeep
