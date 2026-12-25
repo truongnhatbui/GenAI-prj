@@ -1,4 +1,4 @@
-# Generative AI Project Template
+# Generative AI (GenAI) Project Folder Structure Template
 
 A production ready template to help you kickstart and organize your Generative AI projects with clarity and scalability in mind.  
 
