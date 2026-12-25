@@ -57,6 +57,16 @@ A production ready template for building scalable Generative AI apps — structu
 - Use notebooks for rapid testing and iteration  
 - Monitor API usage and set rate limits  
 - Keep code and docs in sync  
+- An Orchestrator to break down tasks and coordinate execution
+- Specialist Agents for retrieval, coding, compliance, analysis, and domain-specific work
+- Tools Layer to connect APIs, databases, MCP servers, and external systems
+- Orchestration Layer to manage workflows, routing, and state
+- Prompt Library to centralize reusable prompts and templates
+- Governance Layer for security, compliance, guardrails, and auditing
+- Evaluation Framework to continuously measure accuracy, safety, and performance
+- API Layer to expose capabilities across products and teams
+- Testing Infrastructure to validate reliability before production
+- Documentation that helps new engineers understand the system quickly
 
 ---
 
