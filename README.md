@@ -1,4 +1,4 @@
-# 🧠 Generative AI Project Template
+# Generative AI Project Template
 
 A production ready template to help you kickstart and organize your Generative AI projects with clarity and scalability in mind.  
 
@@ -6,13 +6,13 @@ Designed to reduce chaos in early development and support long term maintainabil
 
 ---
 
-## 📋 Project Overview
+## Project Overview
 
-A production ready template for building scalable Generative AI apps — structured, maintainable, and built on real-world best practices.
+A production ready template for building scalable Generative AI apps — structured, maintainable, and built on real world best practices.
 
 ---
 
-## 🔧 Key Components
+## Key Components
 
 ```
 
@@ -20,10 +20,18 @@ A production ready template for building scalable Generative AI apps — structu
 📁 data/ → Prompts, embeddings, and other dynamic content
 📁 examples/ → Minimal scripts to test key features
 📁 notebooks/ → Quick experiments and prototyping
+📁 tools/ → Registry and implementation of external tools, APIs, and MCP integrations available to agents.
+📁 orchestration/ → Defines agent workflows, execution graphs, routing logic, and shared runtime state.
+📁 api/ → Service layer exposing agent capabilities through REST/streaming endpoints.
+📁 governance/ → Safety, compliance, auditing, and guardrail mechanisms for responsible AI operation.
+📁 evals/ → Evaluation framework for measuring agent performance, safety, accuracy, and regressions.
 📁 tests/ → Unit, integration, and end-to-end tests
+📁 docs/ → Architecture documentation, design decisions, and technical references.
 
 📁 src/ → The core engine — all logic lives here:
 ├── agents/ → Agent classes: planner, executor, base agent
+├──── orchestrator/ → Central planner responsible for task decomposition, routing, and agent coordination.
+├──── specialists/ → Domain-specific agents that perform focused tasks such as retrieval, coding, and compliance checks.
 ├── memory/ → Short-term and long-term memory modules
 ├── pipelines/ → Chat flows, doc processing, and task routing
 ├── retrieval/ → Vector search and document lookup
@@ -39,7 +47,7 @@ A production ready template for building scalable Generative AI apps — structu
 ```
 ---
 
-## ⚡ Best Practices
+## Best Practices
 
 - Track prompt versions and results  
 - Separate configs using YAML files  
@@ -52,7 +60,7 @@ A production ready template for building scalable Generative AI apps — structu
 
 ---
 
-## 🧭 Getting Started
+## Getting Started
 
 1. Clone the repo  
 2. Install via `requirements.txt`  
@@ -62,7 +70,7 @@ A production ready template for building scalable Generative AI apps — structu
 
 ---
 
-## 💡 Development Tips
+## Development Tips
 
 - Use modular structure  
 - Test components early  
@@ -72,7 +80,7 @@ A production ready template for building scalable Generative AI apps — structu
 
 ---
 
-## 📁 Core Files
+## Core Files
 
 - `requirements.txt` – Package dependencies  
 - `README.md` – Project overview and usage  
@@ -80,7 +88,7 @@ A production ready template for building scalable Generative AI apps — structu
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0).  
 You are free to use, modify, and distribute with minimal restriction.
